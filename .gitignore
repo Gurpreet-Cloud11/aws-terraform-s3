@@ -1,0 +1,27 @@
+# Terraform directories
+.terraform/
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+
+# Variable files
+*.tfvars
+*.tfvars.json
+
+# Plan files
+*.tfplan
+tfplan
+
+# Credentials
+.aws/
+.env
+.env.*
+*.pem
+
+# Crash logs
+crash.log
+crash.*.log
+
+# macOS
+.DS_Store
